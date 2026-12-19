@@ -100,6 +100,7 @@ external/lvgl/         固定版本的官方子模块
 docs/                  接入契约、来源和验证记录
 ```
 
+- [第 1～8 项学习笔记：调用链、边界推演、Linux 移植与可运行实验](docs/lak-study-notes.md)
 - [导航接口和生命周期](docs/navigation.md)
 - [整体架构与模块边界](docs/architecture.md)
 - [分层应用的运行与阅读顺序](examples/linux/README.md)
